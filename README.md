@@ -26,12 +26,6 @@ Apasionado por la arquitectura de software, el desarrollo web, las bases de dato
 
 * **[reservaRest](https://github.com/alejoxpp/reservaRest)** ⭐⭐⭐⭐⭐ — Sistema de reservas para restaurantes con API REST y gestión de disponibilidad.
 
-* **Catálogo Web Interactivo** — Landing page dinámica para la visualización y gestión estructurada de productos.
-
-* **EduAI SENA** — Proyecto de plataforma EdTech orientada a la optimización de procesos de aprendizaje mediante IA.
-
-* **Agencia Mi Parcela** — Solución digital integral e identidad gráfica para servicios de mantenimiento y gestión.
-
 
 ---
 
